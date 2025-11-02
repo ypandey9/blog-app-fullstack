@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Ppn5c-c1EuqVUNUFuOxAP",
+    "title": "Welcome post",
+    "body": "Hi welcome to my channel.",
+    "author": "Yogesh"
+  },
+  {
+    "id": "fbjCPeUc7_jGn9TWnT4GE",
+    "title": "post 2",
+    "body": "this is my test post 3 test",
+    "author": "Yogesh"
+  },
+  {
+    "id": "1",
+    "title": "Welcome to the demo blog",
+    "body": "This is the first post created by the mock backend.",
+    "author": "System"
+  }
+]
